@@ -6,6 +6,7 @@ Free downloads of our games for Windows and Mac. Nothing to sign up for.
 | --- | --- | --- |
 | [The Silt Upon the Shore](#the-silt-upon-the-shore) | Folk horror, choose your own path. In beta. | [All versions](https://github.com/00VOID/void-games/releases?q=silt&expanded=true) |
 | [Twilight 2000: On Your Own](#twilight-2000-on-your-own) | Turn-based squad game, point and click. | [All versions](https://github.com/00VOID/void-games/releases?q=twilight2000&expanded=true) |
+| [Hexward](#hexward) | Solo fantasy role-playing game, turn-based fights. Working title. | Private, no public download |
 
 ## The Silt Upon the Shore
 
@@ -50,6 +51,29 @@ The Windows version hasn't been tried on a real PC yet.
 This is an unofficial fan game based on the Twilight: 2000 tabletop role-playing game. It isn't made or approved by the game's publishers.
 
 **[Download Twilight 2000: On Your Own](https://github.com/00VOID/void-games/releases?q=twilight2000&expanded=true)**
+
+## Hexward
+
+![A cloaked traveller with a staff looks down a winding road to a ruined castle on a hill. A dragon flies out of the clouds. Black and white ink drawing.](images/hexward.jpg)
+
+*One traveller, a wide map, and four quarters to every day.*
+
+You make one adventurer and set out into a wild country of forests, marshes and ruins. Find food and shelter before dark, search old castles, and follow the rumours or ignore them.
+
+You cross a map of hexes a quarter of a day at a time, through wind, rain and cold. Villages have work, goods and people to hire as companions. When talking fails, you fight in turns, on foot or from the saddle. You can claim a place of your own, build it up and defend it. A long campaign runs through it all, with several endings.
+
+- Played with the mouse. The wheel zooms the map, and dragging moves it.
+- Choose from eight peoples and eight professions, then grow through skills, talents and spells.
+- An AI Gamemaster can describe scenes and speak for the people you meet. It's optional and needs your own Anthropic API key. The game's rules still make every roll.
+- The game saves itself as you travel, and you can go back to an earlier day.
+
+**Contains** violence, death, slavery, demons and the walking dead.
+
+The Windows version hasn't been tried by a person on a real PC yet.
+
+This is an unofficial fan game based on the Forbidden Lands tabletop role-playing game. It isn't made or approved by the game's publishers.
+
+**Hexward's downloads are private.** It was made for personal use, so there is no version to download here and the install steps below don't apply to it.
 
 ## How to install
 
