@@ -5,6 +5,7 @@ Free downloads of our games for Windows and Mac. Nothing to sign up for.
 | Game | What it is | Download |
 | --- | --- | --- |
 | [The Silt Upon the Shore](#the-silt-upon-the-shore) | Folk horror, choose your own path. In beta. | [All versions](https://github.com/00VOID/void-games/releases?q=silt&expanded=true) |
+| [Twilight 2000: On Your Own](#twilight-2000-on-your-own) | Turn-based squad game, point and click. | [All versions](https://github.com/00VOID/void-games/releases?q=twilight2000&expanded=true) |
 
 ## The Silt Upon the Shore
 
@@ -26,6 +27,29 @@ You read, and you choose. The story follows four people from the village through
 This is a beta, so the story and pictures may still change.
 
 **[Download The Silt Upon the Shore](https://github.com/00VOID/void-games/releases?q=silt&expanded=true)**
+
+## Twilight 2000: On Your Own
+
+![Four soldiers in helmets stand in a ruined street at sunset, facing a burning tank and a church with two towers.](images/twilight2000.jpg)
+
+*Poland, April 2000. The war is over in every way except the shooting.*
+
+Your division is gone and your squad is cut off behind the lines. Find food, fuel and ammunition, decide whom to trust, and get your people out alive.
+
+You march across a map one shift at a time, walk through towns and talk to the people there, and fight in turns when talking fails. There are 15 chapters, from Poland to Britain, America, Iran and Bangkok. Play them as one long story, or start any of them with a new squad. Each has more than one ending, and a time limit.
+
+- Played with the mouse. The wheel zooms, and holding Tab shows the name of everything you can click.
+- In a fight, take cover, aim, then shoot. Each person can do one slow and one fast thing a round, or two fast ones.
+- **How to play** on the title screen explains the rest.
+- The game saves itself as you travel, and there are three save slots in the menu.
+
+**Contains** war violence, death, hunger, sickness and the aftermath of nuclear attacks.
+
+The Windows version hasn't been tried on a real PC yet.
+
+This is an unofficial fan game based on the Twilight: 2000 tabletop role-playing game. It isn't made or approved by the game's publishers.
+
+**[Download Twilight 2000: On Your Own](https://github.com/00VOID/void-games/releases?q=twilight2000&expanded=true)**
 
 ## How to install
 
