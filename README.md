@@ -1,12 +1,12 @@
 # VOID Games
 
-Free downloads of our games for Windows and Mac. Nothing to sign up for. Hexward needs a password from Toby, and the others are open to everyone.
+Free downloads of our games for Windows and Mac. Nothing to sign up for.
 
 | Game | What it is | Download |
 | --- | --- | --- |
 | [The Silt Upon the Shore](#the-silt-upon-the-shore) | Folk horror, choose your own path. In beta. | [All versions](https://github.com/00VOID/void-games/releases?q=silt&expanded=true) |
 | [Twilight 2000: On Your Own](#twilight-2000-on-your-own) | Turn-based squad game, point and click. | [All versions](https://github.com/00VOID/void-games/releases?q=twilight2000&expanded=true) |
-| [Hexward](#hexward) | Solo fantasy role-playing game, turn-based fights. Working title. | [All versions](https://github.com/00VOID/void-games/releases?q=hexward&expanded=true), password needed |
+| [Hexward](#hexward) | Solo fantasy role-playing game, turn-based fights. Working title. | [All versions](https://github.com/00VOID/void-games/releases?q=hexward&expanded=true) |
 
 ## The Silt Upon the Shore
 
@@ -71,36 +71,13 @@ You cross a map of hexes a quarter of a day at a time, through wind, rain and co
 
 The Windows version hasn't been tried by a person on a real PC yet.
 
-**[Download Hexward](https://github.com/00VOID/void-games/releases?q=hexward&expanded=true)** (you need the password to open it)
-
-### Getting the password
-
-Hexward uses material from the Forbidden Lands books, so it is only for people Toby has given permission to. Ask Toby ([designvoid](https://github.com/designvoid)) for the password, and please don't pass on the password or the unlocked game.
-
-### Installing Hexward
-
-Under **Assets**, choose the file ending in `-windows.exe` or `-mac.dmg`. Ignore the two "Source code" files.
-
-**Windows**
-
-1. Double-click the downloaded file. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
-2. Choose a folder to put the game in, and type the password when asked.
-3. Open the new **Hexward** folder and double-click **Hexward**. If the warning appears again, do the same as in step 1.
-
-**Mac**
-
-1. Double-click the downloaded file and type the password.
-2. Drag **Hexward** into **Applications**.
-3. Open the game. macOS will block it the first time, so close that message.
-4. Go to **System Settings**, then **Privacy & Security**, scroll down and choose **Open Anyway**.
-
-### Credit
-
 Hexward is an unofficial fan project based on the Forbidden Lands tabletop role-playing game by [Free League Publishing](https://freeleaguepublishing.com). Forbidden Lands and its content belong to Free League Publishing, who did not make this game. It is strictly non-commercial and must not be sold.
+
+**[Download Hexward](https://github.com/00VOID/void-games/releases?q=hexward&expanded=true)**
 
 ## How to install
 
-Hexward has [its own steps](#installing-hexward). For the other games, open the game's download link above. The newest version is at the top. Under **Assets**, choose the file ending in `-windows.zip` or `-mac.zip`. Ignore the two "Source code" files, which don't contain the game.
+Open the game's download link above. The newest version is at the top. Under **Assets**, choose the file ending in `-windows.zip` or `-mac.zip`. Ignore the two "Source code" files, which don't contain the game.
 
 ### Windows
 
